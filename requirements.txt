@@ -1,0 +1,10 @@
+# Requirements to install ``pykoop`` and run examples
+numpy>=1.21.0
+scipy>=1.8.0
+scikit-learn>=1.2.0
+PICOS>=2.4.0
+optht>=0.2.0
+Deprecated>=1.2.13
+matplotlib>=3.5.1
+
+cvxopt>=1.3.0

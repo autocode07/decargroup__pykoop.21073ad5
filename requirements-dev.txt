@@ -1,0 +1,12 @@
+# Requirements to install ``pykoop``, run all unit tests, and generate docs
+-r requirements.txt
+
+pandas
+pytest
+pytest-regressions
+sphinx
+sphinx-rtd-theme
+types-Deprecated
+snakeviz
+
+mosek>=9.2.49
